@@ -31,8 +31,8 @@ public class MainActivity extends AppCompatActivity {
                 "Germany", "France", "Italy", "Spain", "Netherlands",
                 "Sweden", "Norway", "Denmark", "Finland", "Switzerland",
                 "Japan", "China", "India", "South Korea", "Singapore",
-                "Brazil", "Argentina", "Mexico", "Chile", "Colombia",
-                "South Africa", "China", "Kenya", "Nigeria", "Morocco"
+                "Indonesia", "Argentina", "Mexico", "Chile", "Colombia",
+                "South Africa", "Taiwan", "Kenya", "Nigeria", "Morocco"
         };
         recyclerView = findViewById(R.id.rv_main);
         RVAdapter adapter = new RVAdapter(data);
