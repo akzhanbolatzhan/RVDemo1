@@ -39,6 +39,13 @@ public class RVAdapter extends RecyclerView.Adapter<RVHolder> {
 
         holder.tv.setText(data[position]);
     }
+    @Override
+    public void onBindViewHolder(
+            @NonNull RVHolder holder,
+            int position) {
+
+        holder.tv.setText(data[position]);
+    }
 
     @Override
     public int getItemCount() {
